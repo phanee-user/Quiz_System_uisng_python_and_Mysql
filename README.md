@@ -3,8 +3,6 @@
 The **Quiz System** is a **Python-based console application** developed using **MySQL** as the database.  
 It allows **users** to register, log in, take quizzes, and view their scores, while an **admin** can manage quiz questions and monitor user performance.
 
-This project demonstrates fundamental concepts of **Python programming**, **database connectivity**, and **modular code design** — making it an excellent example for beginners and a strong addition to a fresher’s GitHub portfolio.
-
 ---
 
 ## 🎯 Project Overview
